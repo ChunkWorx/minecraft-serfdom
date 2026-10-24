@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.ArrayList;
@@ -13,7 +13,7 @@ import java.util.Set;
  * <ol>
  * <li>ready food from its home chest (the container nearest its bed);</li>
  * <li>ready food from the chests of its owner's Work Posts near its bed, nearest post first
- * (Rusty's call: the cook's kitchen is the canteen);</li>
+ * (the cook's kitchen is the canteen);</li>
  * <li>a dish it cooks from its home chest at a free station near home, as much as this meal needs
  * and at most {@link #MOST} at a time;</li>
  * <li>raw food from its home chest, when no free station can cook it;</li>

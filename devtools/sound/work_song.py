@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later
 """Renders the captives' work song (D-0003) to a WAV file, to be heard before it ships.
 
 The game sings each note as the villager's own hum (vanilla's mob/villager/idle2), played at the

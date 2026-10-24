@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.mixin;
 
 import com.chunkworks.serfdom.Workers;
@@ -9,7 +9,7 @@ import net.minecraft.world.entity.npc.CatSpawner;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-/** A captive's bed does not count toward a village's cats (D-0003, Rusty's call). Vanilla spawns a
+/** A captive's bed does not count toward a village's cats (D-0003). Vanilla spawns a
  * cat where more than four occupied beds lie within 48 blocks; the captives' beds there are taken
  * off that count. */
 @Mixin(CatSpawner.class)

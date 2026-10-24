@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.gametest;
 
 import com.chunkworks.serfdom.Serfdom;
@@ -13,7 +13,7 @@ import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /**
- * Serfdom's own creative tab (Rusty, 2026-10-10: a pane for every mod with recipes): the Work Post,
+ * Serfdom's own creative tab (2026-10-10: a pane for every mod with recipes): the Work Post,
  * the For Sale block and the Chain Lead, each in the vanilla tab it was in before too.
  */
 @GameTestHolder("serfdom") @PrefixGameTestTemplate(false)

@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import com.chunkworks.serfdom.domain.Recipes.*;
@@ -15,7 +15,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * rounded up; two levels (the rifle) refused at depth 1, covered at depth 2 with the shared iron
  * counted once and the steps leaves first; an alternative only makeable later in its list; a failed
  * rule backed out cleanly; yield-ascending order; the ingot-nugget-block cycle; the chain of what is
- * being made (Rusty's report of 2026-09-27); a rule spending its own result; a shared material never
+ * being made (a report of 2026-09-27); a rule spending its own result; a shared material never
  * counted twice; one kind per cell; shortages merged per option list; bad input; immutability.
  *
  * <p>making: nothing needed; no rule at all; depth 0; one rule covered and short; the first covered

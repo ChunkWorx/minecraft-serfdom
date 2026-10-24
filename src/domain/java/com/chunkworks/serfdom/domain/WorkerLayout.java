@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.List;
@@ -6,7 +6,7 @@ import java.util.List;
 /** Where everything sits on the Worker Screen (D-0004), in GUI pixels from the panel's top left:
  * the four wearing slots in a column, the worker drawn beside them, its details and the buttons to
  * their right, and the player's inventory below. Shared by the menu, which places the slots, and
- * the screen, which draws the rest. It must fit at GUI scale 5 on Rusty's 3440×1440 screen
+ * the screen, which draws the rest. It must fit at GUI scale 5 on a 3440×1440 screen
  * (688×288). A slot's position is where its item is drawn; its frame is a pixel larger all round. */
 public final class WorkerLayout {
     public static final int WIDTH = 312, PAD = 8, SLOT = 18, LINE = 11;

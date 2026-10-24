@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom;
 
 import com.chunkworks.serfdom.job.Jobs;
@@ -140,7 +140,7 @@ public final class Serfdom {
     public static final DeferredHolder<net.minecraft.world.inventory.MenuType<?>, net.minecraft.world.inventory.MenuType<com.chunkworks.serfdom.market.ForSaleMenu>> FOR_SALE_MENU = MENUS.register("for_sale",
             () -> new net.minecraft.world.inventory.MenuType<>(com.chunkworks.serfdom.market.ForSaleMenu::new, net.minecraft.world.flag.FeatureFlags.DEFAULT_FLAGS));
 
-    /** Serfdom's own creative tab (Rusty, 2026-10-10: a pane for every mod with recipes): the Work Post, the For Sale block and the Chain Lead. */
+    /** Serfdom's own creative tab (2026-10-10: a pane for every mod with recipes): the Work Post, the For Sale block and the Chain Lead. */
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_TAB = TABS.register("main", () -> CreativeModeTab.builder()
             .title(net.minecraft.network.chat.Component.translatable("itemGroup.serfdom"))
             .icon(() -> WORK_POST_ITEM.get().getDefaultInstance())

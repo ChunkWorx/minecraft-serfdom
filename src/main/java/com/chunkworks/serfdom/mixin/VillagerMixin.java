@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.mixin;
 
 import com.chunkworks.serfdom.WorkerBrain;
@@ -50,7 +50,7 @@ abstract class VillagerMixin {
         com.chunkworks.serfdom.market.Purses.close((Villager) (Object) this);
     }
 
-    /** A captive never wants a golem (D-0003, Rusty's call): it neither summons one, by gossip or in
+    /** A captive never wants a golem (D-0003): it neither summons one, by gossip or in
      * a panic, nor counts toward another villager's summons. Every summons asks this. */
     @Inject(method = "wantsToSpawnGolem", at = @At("HEAD"), cancellable = true)
     private void serfdom$noGolemForCaptives(long gameTime, org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<Boolean> cir) {

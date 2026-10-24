@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom;
 
 import net.minecraft.world.entity.LivingEntity;
@@ -6,7 +6,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
 
-/** The chain lead (D-0001, Rusty's idea; D-0003): the one way to take a villager somewhere far, and
+/** The chain lead (D-0001, D-0003): the one way to take a villager somewhere far, and
  * the capture. On an owned villager it cuffs it and leads it, and the cuffs stay on until the owner
  * takes them off: a chain that snaps past ten blocks leaves the villager standing in them. Held on
  * a free villager it is the capture ({@link Captures}), which is why it can be held in use; used on

@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.ArrayList;
@@ -8,7 +8,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 
-/** What a farmer sows (D-0008). Rusty: "copy what grows near, so long as their copying does not
+/** What a farmer sows (D-0008): "copy what grows near, so long as their copying does not
  * interfere with what you decided is to be grown." Only bare farmland is sown, no crop is ever
  * replaced, and no ground is tilled:
  * <ol>

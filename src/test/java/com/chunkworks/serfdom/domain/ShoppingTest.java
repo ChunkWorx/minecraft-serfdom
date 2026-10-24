@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import com.chunkworks.serfdom.domain.Shopping.Dest;
@@ -118,9 +118,9 @@ final class ShoppingTest {
 
     @Test void inABoughtVillageOnlyTheOwnersAndHisTrustedPlayersStalls() {
         assertTrue(Shopping.allowed(Optional.empty(), "anyone", false));
-        assertTrue(Shopping.allowed(Optional.of("rusty"), "rusty", false));
-        assertTrue(Shopping.allowed(Optional.of("rusty"), "friend", true));
-        assertFalse(Shopping.allowed(Optional.of("rusty"), "stranger", false));
+        assertTrue(Shopping.allowed(Optional.of("alex"), "alex", false));
+        assertTrue(Shopping.allowed(Optional.of("alex"), "friend", true));
+        assertFalse(Shopping.allowed(Optional.of("alex"), "stranger", false));
     }
 
     @Test void theSalesThatMeetAWant() {

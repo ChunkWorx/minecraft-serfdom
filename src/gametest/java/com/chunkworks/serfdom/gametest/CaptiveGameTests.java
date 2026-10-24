@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.gametest;
 
 import com.chunkworks.carried.api.Carried;
@@ -375,7 +375,7 @@ public final class CaptiveGameTests {
     }
 
     /** In a bought village, a stranger's chain is refused; the owner takes one of its people with a
-     * guard watching and commits no crime: no case, nothing owed (Rusty's call, D-0003). */
+     * guard watching and commits no crime: no case, nothing owed (a design call, D-0003). */
     @GameTest(template = "arena", timeoutTicks = 300, batch = "captives")
     public void aBoughtVillagesOwnerTakesItsPeopleFreelyAndAStrangerNotAtAll(GameTestHelper h) {
         var hut = Huts.plant(h, 0);
@@ -437,7 +437,7 @@ public final class CaptiveGameTests {
     }
 
     /** Five owned villagers asleep lately in five beds: hired, each wants a golem and their beds bring
-     * a cat; made captives, none wants a golem and their beds bring none (Rusty's call, D-0003). */
+     * a cat; made captives, none wants a golem and their beds bring none (a design call, D-0003). */
     @GameTest(template = "yard", timeoutTicks = 100, batch = "captives")
     public void captivesWantNoGolemAndTheirBedsBringNoCat(GameTestHelper h) throws Exception {
         Yard.floor(h);

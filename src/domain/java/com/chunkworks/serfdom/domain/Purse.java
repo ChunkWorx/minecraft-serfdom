@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.Objects;
@@ -30,7 +30,7 @@ public record Purse(int emeralds, long lastMorning) {
         if (emeralds < 0) throw new IllegalArgumentException("emeralds " + emeralds);
     }
 
-    /** effects: the purse a villager starts with (Rusty's call): one {@code found} in the world (it
+    /** effects: the purse a villager starts with: one {@code found} in the world (it
      * was there before purses, or comes with a newly generated chunk) starts at the cap; one born,
      * cured or spawned starts at the deposit line, never above the cap. */
     public static Purse start(boolean found, Rules r) {

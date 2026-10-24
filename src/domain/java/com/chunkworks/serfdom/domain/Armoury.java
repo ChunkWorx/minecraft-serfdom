@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.Comparator;
@@ -8,7 +8,7 @@ import java.util.Optional;
 
 /** What a worker takes from its chests when a raid comes (D-0007): the best ranged weapon it has ammo
  * for, and the best melee weapon as a backup. "Best" is the most damage a second. A launcher is never
- * taken (Rusty's call). Ties go to the lower id (the order the chests were read in).
+ * taken. Ties go to the lower id (the order the chests were read in).
  *
  * <p>Damage a second: melee, its damage times its attacks a second; a bow or a crossbow, a full-draw
  * arrow's damage over a draw or a charge; a gun, its damage over a whole magazine fired and reloaded. */

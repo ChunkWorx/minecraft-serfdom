@@ -1,16 +1,16 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import com.chunkworks.serfdom.domain.WorkerLayout.Rect;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Partitions: the screens it must fit (Rusty's 3440×1440 at GUI scale 5, the booth's 1280×720 at
+/** Partitions: the screens it must fit (a 3440×1440 at GUI scale 5, the booth's 1280×720 at
  * scale 2) and one it cannot; the seven detail rows (D-0006's purse) and the height they make; every
  * part inside the panel; every pair of parts apart; the wearing
  * slots stacked; the inventory centred; a rectangle with no size refused. */
 final class WorkerLayoutTest {
-    @Test void itFitsRustysScreenAtGuiScaleFiveAndTheBooths() {
+    @Test void itFitsAnUltrawideAtGuiScaleFiveAndTheBooths() {
         assertTrue(WorkerLayout.fits(3440 / 5, 1440 / 5), WorkerLayout.WIDTH + "×" + WorkerLayout.HEIGHT + " in 688×288");
         assertTrue(WorkerLayout.fits(1280 / 2, 720 / 2));
         assertFalse(WorkerLayout.fits(300, 200));

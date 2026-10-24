@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later
 """Serfdom's pixel art, drawn by hand in code: the Work Post's wood and board, the chain lead,
 the manacles and the chain across folded arms, the sheet of need icons, and the For Sale block's counter, cloth and sign (D-0006). Run from the repo root:
 
@@ -18,7 +18,7 @@ OAK = ["#4b3720", "#5e4527", "#73552f", "#8a6a3c", "#a07d48", "#b69257"]
 # Iron, dark to light.
 IRON = ["#2b2c30", "#46484e", "#6b6e75", "#9a9da4", "#c4c7cc", "#e6e8ea"]
 # An iron ingot's greys, dark to light: the chain lead and the manacles are the ingot's colour
-# (Rusty, 2026-10-06: the anvil's iron was "way too dark").
+# (2026-10-06: the anvil's iron was "way too dark").
 INGOT = ["#353535", "#5e5e5e", "#727272", "#a8a8a8", "#d8d8d8", "#ffffff"]
 INK = "#2a211b"
 CREAM = "#efe4c4"

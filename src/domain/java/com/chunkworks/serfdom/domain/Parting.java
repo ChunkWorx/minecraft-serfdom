@@ -1,9 +1,9 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import java.util.Objects;
 
-/** What a worker's worn gear does as the worker stops being its owner's (D-0004, Rusty's call):
+/** What a worker's worn gear does as the worker stops being its owner's (D-0004):
  *
  * <ul>
  * <li>it dies, or turns into a zombie villager: every piece drops with the rest of its things, but

@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.domain;
 
 import com.chunkworks.serfdom.domain.Farm.Offer;
@@ -24,7 +24,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * <li>refused: a negative radius, a null owner, a negative distance.</li>
  * </ul> */
 final class FarmTest {
-    private static Post post(int x, int y, int z, int radius) { return new Post(new Cell(x, y, z), radius, "rusty", "serfdom:farming"); }
+    private static Post post(int x, int y, int z, int radius) { return new Post(new Cell(x, y, z), radius, "alex", "serfdom:farming"); }
     private static Offer offer(int px, int pz, long d, boolean own) { return new Offer(new Plot(px, pz), d, own); }
 
     @Test void areasThatOverlapOrTouchAreOneFarm() {
@@ -55,7 +55,7 @@ final class FarmTest {
     @Test void anotherOwnerOrJobIsNeverLinked() {
         var a = post(0, 64, 0, 8);
         assertFalse(Farm.touches(a, new Post(new Cell(4, 64, 0), 8, "someone", "serfdom:farming")));
-        assertFalse(Farm.touches(a, new Post(new Cell(4, 64, 0), 8, "rusty", "serfdom:woodcutting")));
+        assertFalse(Farm.touches(a, new Post(new Cell(4, 64, 0), 8, "alex", "serfdom:woodcutting")));
     }
 
     @Test void aFarmIsEveryPostLinkedThroughOthers() {

@@ -5,7 +5,7 @@ NeoForge 21.1.248**. Give a worker a bed and a Work Post, and it fells the trees
 crops around the post, or cooks or smiths at the stations around it, and puts what it makes away
 in your chests.
 
-By Rusty Shackleford and nfx, AGPL-3.0-or-later.
+By Chunkworks, AGPL-3.0-or-later.
 
 This is 0.9.3:
 - phase 1: woodcutting and farming, cooking and the blacksmith;
@@ -483,7 +483,7 @@ When a worker lacks something, an icon floats over its head. You see it within e
 Work starts again by itself once the need is met. The stock list says which row lacks what.
 
 Hired workers can summon iron golems as other villagers do: it takes five that have slept in the
-last day gossiping together, or three panicking at a zombie. Captives never do (Rusty's call).
+last day gossiping together, or three panicking at a zombie. Captives never do.
 
 A worker that dies, or is turned into a zombie villager, drops the tool it keeps, everything it
 carries, everything it wears and the chain on it. A cured one is a free villager.

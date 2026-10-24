@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.job;
 
 import com.chunkworks.serfdom.Serfdom;
@@ -35,7 +35,7 @@ import net.neoforged.neoforge.items.ItemHandlerHelper;
 
 /** Where a worker's meals come from (D-0005): its home chest (the storage nearest its bed, within
  * {@link #HOME_REACH} blocks), its owner's Work Posts within the bed-to-post reach (the canteen,
- * Rusty's call), and the free stations within {@link #KITCHEN_REACH} blocks of the home chest. Read
+ *), and the free stations within {@link #KITCHEN_REACH} blocks of the home chest. Read
  * when a meal begins and between bites, never per tick. */
 public final class Kitchen {
     public static final int HOME_REACH = 8, KITCHEN_REACH = 16;

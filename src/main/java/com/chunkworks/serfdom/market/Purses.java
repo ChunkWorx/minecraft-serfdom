@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later */
 package com.chunkworks.serfdom.market;
 
 import com.chunkworks.serfdom.Serfdom;
@@ -29,7 +29,7 @@ import net.neoforged.neoforge.event.entity.player.TradeWithVillagerEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /** Every villager's purse (D-0006), saved with it beside its shopping day: how a villager starts
- * (Rusty's call: full when found in the world, at the deposit line when new; NeoForge's finalize
+ * (full when found in the world, at the deposit line when new; NeoForge's finalize
  * event names how it was made, since a villager generated with its chunk does not join as loaded
  * from disk), the trades with players
  * that pay from it and into it, the morning deposit, and the hire fee. The rules are the domain's
@@ -93,7 +93,7 @@ public final class Purses {
      * never a captive. */
     public static boolean citizen(Villager villager) { return !villager.isBaby() && !Workers.of(villager).captive(); }
 
-    /** effects: a villager as it is made (Rusty's call): one a village's structure places, as a chunk
+    /** effects: a villager as it is made: one a village's structure places, as a chunk
      * is generated, starts full; one born, cured, hatched from an egg, summoned or spawned starts at the
      * deposit line. Every spawn but a structure's is new. Set whatever it had: a cure finalizes the
      * villager after it has joined its level. */
@@ -104,7 +104,7 @@ public final class Purses {
     }
 
     /** effects: a villager joining a level without a purse gets a full one: it was in the world before
-     * purses (Rusty's call). A stack it only showed in its hand is taken away. */
+     * purses. A stack it only showed in its hand is taken away. */
     static void joined(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide() || !(event.getEntity() instanceof Villager villager)) return;
         if (!villager.hasData(Serfdom.PURSE)) set(villager, new Saved(Purse.start(true, rules()), Shopping.Day.NONE));
